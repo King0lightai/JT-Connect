@@ -1,0 +1,2183 @@
+{
+ "format": 1,
+ "id": "jobtread-connect-2027",
+ "name": "JobTread Connect 2027",
+ "shortName": "Connect 2027",
+ "organizer": "JobTread",
+ "location": "Addison, TX (Dallas)",
+ "venue": "Renaissance Dallas Addison Hotel",
+ "address": "15201 Dallas Pkwy, Addison, TX 75001",
+ "timezone": "America/Chicago",
+ "startDate": "2027-01-12",
+ "endDate": "2027-01-15",
+ "website": "https://www.jobtread.com/connect",
+ "scheduleUrl": "https://www.jobtread.com/connect/schedule",
+ "source": "Public schedule at jobtread.com/connect/schedule, retrieved 2026-12-06",
+ "info": [
+  {
+   "title": "Plan your trip",
+   "body": "Tue Jan 12: fly in, arrive by 3 PM for early check-in.\nWed Jan 13: Day 1 + Welcome Party.\nThu Jan 14: Day 2 + Big Night Out.\nFri Jan 15: Day 3 ends at 4 PM. Fly out after 6 PM."
+  },
+  {
+   "title": "Conference hotel",
+   "body": "Renaissance Dallas Addison Hotel\n15201 Dallas Pkwy, Addison, TX 75001\nHotel parking is $10/day. Check-in 3 PM, check-out 11 AM."
+  },
+  {
+   "title": "Airports",
+   "body": "Dallas Love Field (DAL): 12 miles, about 24 min.\nDFW International (DFW): 20 miles, about 25 min by car, or DART Silver Line to Addison Station, then a short walk."
+  },
+  {
+   "title": "NARI CEU credit",
+   "body": "Education sessions and keynotes are approved for NARI Continuing Education Units. Mark sessions as attended in this app, then export your attendance list from the CEU screen and submit it to NARI."
+  }
+ ],
+ "tracks": [
+  {
+   "id": "ai",
+   "name": "AI",
+   "description": "These sessions are for those seeking to enhance their financial management skills within JobTread. They cover topics related to financial tracking, job costing, budgeting, reporting, QBO integration, and workflows."
+  },
+  {
+   "id": "advanced",
+   "name": "Advanced",
+   "description": "These sessions are for users who are already proficient with JobTread’s features. It delves into advanced tools and functions, providing in-depth training and real-life examples of workflows and customizations."
+  },
+  {
+   "id": "automation",
+   "name": "Automation",
+   "description": "Discover how to save time and reduce errors by automating repetitive tasks and streamlining your processes with JobTread."
+  },
+  {
+   "id": "beginner",
+   "name": "Beginner",
+   "description": "These sessions cover how to use all the basic JobTread features and helps you get acquainted with the platform so you can use it effectively in your day-to-day tasks."
+  },
+  {
+   "id": "business",
+   "name": "Business",
+   "description": "Get inspired by leadership strategies that can help you empower your team and foster a positive work culture."
+  },
+  {
+   "id": "communications",
+   "name": "Communications",
+   "description": "These sessions are for those seeking to enhance their financial management skills within JobTread. They cover topics related to financial tracking, job costing, budgeting, reporting, QBO integration, and workflows."
+  },
+  {
+   "id": "estimating",
+   "name": "Estimating",
+   "description": "Gain insights into mastering accurate estimates to ensure project profitability and client satisfaction."
+  },
+  {
+   "id": "financial",
+   "name": "Financial",
+   "description": "These sessions are for those seeking to enhance their financial management skills within JobTread. They cover topics related to financial tracking, job costing, budgeting, reporting, QBO integration, and workflows."
+  },
+  {
+   "id": "implementation",
+   "name": "Implementation",
+   "description": "Learn essential tips and techniques to get your business up and running in JobTread."
+  },
+  {
+   "id": "integration",
+   "name": "Integration",
+   "description": "Discover how to connect JobTread with the tools you already use to streamline workflows and boost productivity."
+  },
+  {
+   "id": "intermediate",
+   "name": "Intermediate",
+   "description": "These sessions focus on expanding users’ skills by introducing more advanced features and functionalities, while showcasing industry best practices and use cases."
+  },
+  {
+   "id": "leadership",
+   "name": "Leadership",
+   "description": "Gain insights to strengthen your leadership, empower your team, and build a culture that drives long-term success."
+  },
+  {
+   "id": "marketing",
+   "name": "Marketing",
+   "description": "Uncover effective marketing tactics to help your construction business attract new leads and grow your brand."
+  },
+  {
+   "id": "project-management",
+   "name": "Project Management",
+   "description": "Learn how to effectively manage your projects, ensuring on-time delivery and improved collaboration."
+  },
+  {
+   "id": "roundtables",
+   "name": "Roundtables",
+   "description": "These topic-based roundtable discussions allow users to share experiences, challenges, and best practices with one another."
+  },
+  {
+   "id": "sales",
+   "name": "Sales",
+   "description": "Discover sales strategies that can help you close more deals and accelerate business growth."
+  },
+  {
+   "id": "training",
+   "name": "Training",
+   "description": "Learn the core functionality of JobTread from our expert trainers, and build confidence using the platform’s essential tools."
+  },
+  {
+   "id": "workflows",
+   "name": "Workflows",
+   "description": "Understand how to optimize workflows for smoother operations, from planning to project completion."
+  }
+ ],
+ "sessions": [
+  {
+   "id": "womens-summit",
+   "day": "2027-01-12",
+   "start": "09:00",
+   "end": "16:00",
+   "block": "General",
+   "title": "JobTread Women's Summit",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [],
+   "speakers": [],
+   "description": "Join fellow women in construction for a full day of connecting, learning, and leading together. Additional ticket required."
+  },
+  {
+   "id": "attendee-check-in",
+   "day": "2027-01-12",
+   "start": "12:00",
+   "end": "19:00",
+   "block": "General",
+   "title": "Attendee Check-In",
+   "location": "Check-in",
+   "mapUrl": "https://www.jobtread.com/images/connect/2027/maps/check-in.webp",
+   "tracks": [],
+   "speakers": [],
+   "description": "Beat the rush and check in early! Stop by the registration desk, pick up your badge, and get ready for an incredible experience at JobTread Connect."
+  },
+  {
+   "id": "check-in-networking-breakfast",
+   "day": "2027-01-13",
+   "start": "07:00",
+   "end": "08:30",
+   "block": "General",
+   "title": "Check-In, Networking, Breakfast",
+   "location": "Breakfast & Lunch",
+   "mapUrl": "https://www.jobtread.com/images/connect/2027/maps/breakfast-lunch.webp",
+   "tracks": [],
+   "speakers": [],
+   "description": "Start your day off right with a warm welcome, breakfast, and a chance to meet fellow attendees. Connect with like-minded professionals as you prepare for a full day of learning and inspiration."
+  },
+  {
+   "id": "opening-session-kickoff",
+   "day": "2027-01-13",
+   "start": "08:30",
+   "end": "09:30",
+   "block": "General",
+   "title": "Opening Session Kickoff",
+   "location": "Main Stage",
+   "mapUrl": "https://www.jobtread.com/images/connect/2027/maps/main-stage.webp",
+   "tracks": [],
+   "speakers": [
+    {
+     "name": "Anna Hunter",
+     "role": "Director of Learning & Development, JobTread"
+    },
+    {
+     "name": "Eric Fortenberry",
+     "role": "Founder & CEO, JobTread"
+    }
+   ],
+   "description": "Let’s get ready to rumble! Join us for the high-energy opening session as we set the stage for three days of learning, networking, and growth."
+  },
+  {
+   "id": "the-top-5-things-i-got-wrong-and-eventually-got-right-while-building-a-150-million-business",
+   "day": "2027-01-13",
+   "start": "09:30",
+   "end": "10:30",
+   "block": "Keynote",
+   "title": "The Top 5 Things I Got Wrong—and Eventually Got Right—While Building a $150 Million Business",
+   "location": "Main Stage",
+   "mapUrl": "https://www.jobtread.com/images/connect/2027/maps/main-stage.webp",
+   "tracks": [],
+   "speakers": [
+    {
+     "name": "Brian Gottlieb",
+     "role": "Angel Investor | Keynote Speaker | Author"
+    }
+   ],
+   "description": "In this fast-paced keynote, Brian Gottlieb shares the biggest mistakes he made while building a business—decisions that seemed right at the time but ultimately created chaos. Through those experiences, he learned that while chaos can produce revenue, discipline produces profit."
+  },
+  {
+   "id": "ai-show-and-tell-reporting-and-insights",
+   "day": "2027-01-13",
+   "start": "11:00",
+   "end": "12:00",
+   "block": "Education Sessions",
+   "title": "AI Show and Tell: Reporting & Insights",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "ai",
+    "business"
+   ],
+   "speakers": [],
+   "description": "During this AI Show and Tell, you'll watch JobTread’s built-in AI turn simple questions into powerful reports and real insights about your business. Then we’ll show you how to use those reports to build dashboards that keep your most important numbers front and center."
+  },
+  {
+   "id": "build-something-people-want-to-be-part-of",
+   "day": "2027-01-13",
+   "start": "11:00",
+   "end": "12:00",
+   "block": "Education Sessions",
+   "title": "Build Something People Want to Be Part Of - How a Clear Vision Attracts A-Players, Ideal Clients, and Lasting Growth",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "leadership"
+   ],
+   "speakers": [
+    {
+     "name": "Joshua McMahon",
+     "role": "President, McMahon Custom Homes"
+    }
+   ],
+   "description": "Great companies don’t just recruit great people; they create something great people want to be part of. In this practical, high-energy session, Joshua McMahon will show you how to clarify your company’s vision, use it to attract and retain the right team members and clients, and align your people and systems around your destination. You’ll leave with a practical framework for turning your vision into a daily leadership tool that helps you make better hiring decisions, create stronger client relationships, and build a company positioned for lasting growth."
+  },
+  {
+   "id": "how-to-build-an-estmate",
+   "day": "2027-01-13",
+   "start": "11:00",
+   "end": "12:00",
+   "block": "Education Sessions",
+   "title": "How to Buld an Estimate",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "estimating",
+    "ai"
+   ],
+   "speakers": [
+    {
+     "name": "Brandon Richardson",
+     "role": "Customer Training Specialist, JobTread"
+    }
+   ],
+   "description": "Learn the basics of building a budget in JobTread, from creating line items by hand to using our AI Budget Builder. This session gives you a clear, simple path to creating job-winning estimates faster and with more confidence."
+  },
+  {
+   "id": "quickbooks-online-integration",
+   "day": "2027-01-13",
+   "start": "11:00",
+   "end": "12:00",
+   "block": "Education Sessions",
+   "title": "QuickBooks Online Integration",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "financial"
+   ],
+   "speakers": [
+    {
+     "name": "Penny Lane Crull",
+     "role": "CFO, Penny Lane U"
+    }
+   ],
+   "description": "Learn how JobTread and QuickBooks Online work together, from setting up QuickBooks the right way to understanding exactly what syncs between the two. You’ll leave with a clear picture of how your data flows so your books stay accurate and your team spends less time fixing errors."
+  },
+  {
+   "id": "sell-the-price",
+   "day": "2027-01-13",
+   "start": "11:00",
+   "end": "12:00",
+   "block": "Education Sessions",
+   "title": "Signed Up, Now What? JobTread for Specialty Contractors",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "project-management"
+   ],
+   "speakers": [
+    {
+     "name": "Brian Weerstra",
+     "role": "President, Premier Property Resources LLC"
+    }
+   ],
+   "description": "\"How much will this cost?\" is the question every contractor dreads because early on, you honestly don't know - this session shows how to turn that uncertainty into a selling point by teaching clients the process instead of chasing a number. You'll leave with a repeatable pre-con workflow in JobTread, using structured estimates, selections, and a client-facing portal to shift the conversation from 'what's it cost?' to 'how much do I want to spend?\""
+  },
+  {
+   "id": "the-perception-gap",
+   "day": "2027-01-13",
+   "start": "11:00",
+   "end": "12:00",
+   "block": "Education Sessions",
+   "title": "The Perception Gap: Why Good Work Loses Bids",
+   "location": "Main Stage",
+   "mapUrl": "https://www.jobtread.com/images/connect/2027/maps/main-stage.webp",
+   "tracks": [
+    "sales"
+   ],
+   "speakers": [
+    {
+     "name": "Benjamin Camping",
+     "role": "Owner, SDG Electric"
+    }
+   ],
+   "description": "Customers don't buy the best work - they buy the work they perceive is best, and most contractors lose bids not because their craftsmanship falls short, but because that quality is invisible to a customer who can't judge what's behind the walls. This session breaks down the specific, mostly free levers that close the perception gap, including a live demonstration, so you can charge more without cutting a single corner."
+  },
+  {
+   "id": "roundtable-1",
+   "day": "2027-01-13",
+   "start": "11:00",
+   "end": "12:00",
+   "block": "Education Sessions",
+   "title": "What Did You Come to Connect to Fix?",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "roundtables"
+   ],
+   "speakers": [],
+   "description": ""
+  },
+  {
+   "id": "lunch-roundtables",
+   "day": "2027-01-13",
+   "start": "12:00",
+   "end": "13:30",
+   "block": "General",
+   "title": "Lunch & Roundtables",
+   "location": "Breakfast & Lunch",
+   "mapUrl": "https://www.jobtread.com/images/connect/2027/maps/breakfast-lunch.webp",
+   "tracks": [],
+   "speakers": [],
+   "description": "Enjoy a delicious lunch while diving into engaging conversations with other contractors. Grab a seat at an industry-specific roundtable to share best practices and learn from your peers.\nSponsored by: RefinedVA"
+  },
+  {
+   "id": "building-better",
+   "day": "2027-01-13",
+   "start": "13:30",
+   "end": "14:30",
+   "block": "Education Sessions",
+   "title": "Building Better: Using JobTread to Run a Growing Business",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "project-management"
+   ],
+   "speakers": [
+    {
+     "name": "Cody Holloway",
+     "role": "Founder/CEO, 1845 Barndominiums"
+    }
+   ],
+   "description": "Running a growing construction business requires much more than knowing how to build. In this session, Cody Holloway will share how his team uses JobTread to bring structure, efficiency, and accountability to the entire project lifecycle.\nAttendees will get an inside look at how 1845 uses JobTread to manage projects from the initial estimate through completion, including estimating, project management, communication, change orders, scheduling, and keeping teams and customers aligned throughout the build.\nCody will also share lessons learned from implementing JobTread in a specialized steel building business, including what has worked, what they have changed along the way, and how better systems have helped the company scale.\nThe goal is to give attendees practical ideas they can take back to their own businesses, regardless of the type of construction they specialize in. Attendees will leave with actionable strategies for creating more consistent workflows, improving communication, preventing things from falling through the cracks, and using JobTread to build a more organized and scalable business."
+  },
+  {
+   "id": "built-on-purpose",
+   "day": "2027-01-13",
+   "start": "13:30",
+   "end": "14:30",
+   "block": "Education Sessions",
+   "title": "Built on Purpose: Five Decisions that Reshaped a Custom Pool Company",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "business"
+   ],
+   "speakers": [
+    {
+     "name": "Liliana Escudero",
+     "role": "President, J Designs Pool & Spa"
+    }
+   ],
+   "description": "Every construction business is shaped by a handful of pivotal decisions. This session breaks down five that transformed a custom pool construction company, from repricing everything to building boutique instead of chasing volume. You'll walk away with the business thinking behind each choice and practical ideas to stop making decisions by default and start building your own business intentionally."
+  },
+  {
+   "id": "cost-group-clarity",
+   "day": "2027-01-13",
+   "start": "13:30",
+   "end": "14:30",
+   "block": "Education Sessions",
+   "title": "Cost Group Clarity - Making Sense of Cost Group Structure",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "estimating"
+   ],
+   "speakers": [
+    {
+     "name": "Scott Worley",
+     "role": "Owner, Landsmith, LLC"
+    }
+   ],
+   "description": "Cost group clarity can make it or break it for most contractors in JobTread. We'll show how we reverse engineered our proposals to create a flexible cost group structure that brings clarity to estimating and presenting and how our approach can work for you."
+  },
+  {
+   "id": "from-300-to-inc-5000-company",
+   "day": "2027-01-13",
+   "start": "13:30",
+   "end": "14:30",
+   "block": "Education Sessions",
+   "title": "From $300 to Inc. 5000 Company: How Renovating KC Built Every Department Around JobTread",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "business"
+   ],
+   "speakers": [
+    {
+     "name": "Steven Ross",
+     "role": "President + Owner, Renovating KC Design + Remodel"
+    },
+    {
+     "name": "Jessica Berry",
+     "role": "Director of Design, Renovating KC Design + Remodel"
+    }
+   ],
+   "description": "Renovating KC started in 2021 with $300 and grew into the #2 fastest-growing design + remodel firm in the country, ranked #139 overall on the Inc. 5000.\nToday, our 35+ team members run around 100 projects a year, and JobTread is the backbone of all of it. Steven Ross (Owner + President) and Jessica Berry (Director of Design) will show you how we did it, including the parts that didn't go according to plan.\nThis isn't a polished success story. It's the real one: the wins, the expensive mistakes, and the \"never again\" moments that shaped how we run the company today. You'll see actual JobTread setups that connect our sales, design, construction, and client communication. You'll learn how we built accountability across a growing team, and you'll hear what we'd do differently if we were starting over.\nIf you're trying to scale without losing quality, your margins, or your sanity, grab a seat. You'll laugh, you'll learn, and you'll leave with ideas you can put to work in your own JobTread account the Monday you get home."
+  },
+  {
+   "id": "know-your-numbers-job-costing-in-jobtread",
+   "day": "2027-01-13",
+   "start": "13:30",
+   "end": "14:30",
+   "block": "Education Sessions",
+   "title": "Know Your Numbers: Job Costing in JobTread",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "financial",
+    "training"
+   ],
+   "speakers": [
+    {
+     "name": "Rachel Booth",
+     "role": "Customer Training Specialist, JobTread"
+    }
+   ],
+   "description": "Understand how to track job costs, manage bills, create invoices, and monitor profitability. Learn how JobTread connects your project activity to real-time financial performance."
+  },
+  {
+   "id": "roundtable-2",
+   "day": "2027-01-13",
+   "start": "13:30",
+   "end": "14:30",
+   "block": "Education Sessions",
+   "title": "Rate My Estimate: Pricing, Presentation, and What Wins the Job",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "roundtables",
+    "estimating"
+   ],
+   "speakers": [],
+   "description": ""
+  },
+  {
+   "id": "where-to-start",
+   "day": "2027-01-13",
+   "start": "13:30",
+   "end": "14:30",
+   "block": "Education Sessions",
+   "title": "Where to Start: A Phased Framework for Implementing JobTread",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "implementation"
+   ],
+   "speakers": [
+    {
+     "name": "Lindsay Reynolds",
+     "role": "Owner, FTD Homes"
+    }
+   ],
+   "description": "JobTread implementation doesn't feel overwhelming because the system is complicated - it's overwhelming because you could build almost anything, and it's hard to know what to build first. This session gives you a clear framework for prioritizing pain points, avoiding overbuilding, getting team buy-in, and rolling out JobTread in phases so it becomes a tool your team actually uses instead of another piece of software."
+  },
+  {
+   "id": "built-for-more",
+   "day": "2027-01-13",
+   "start": "15:00",
+   "end": "16:00",
+   "block": "Education Sessions",
+   "title": "Built for More: A Four-Pillar Framework for Scaling Your Business",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "leadership"
+   ],
+   "speakers": [
+    {
+     "name": "Michael James",
+     "role": "Owner/Founder, Michael James Remodeling"
+    }
+   ],
+   "description": "Were you built for a six-figure business, or something bigger? Michael James was stuck at six figures for 20 years until he lost everything. Then he rode a bicycle 3,500 miles solo across America and came home to rebuild his remodeling company into a business doing $3 million and beyond. In this session, he shares what he learned on the road and the blueprint he used to break through. This isn't a list of quick hacks, but a proven roadmap for overcoming what is really holding your business back."
+  },
+  {
+   "id": "cash-accrual-and-wip-accounting-explained",
+   "day": "2027-01-13",
+   "start": "15:00",
+   "end": "16:00",
+   "block": "Education Sessions",
+   "title": "Cash, Accrual & WIP Accounting Explained",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "financial"
+   ],
+   "speakers": [
+    {
+     "name": "Aaron McGinnis",
+     "role": "Build Director | Principal | Founder, Contractors Team"
+    }
+   ],
+   "description": "Get a clear, plain-English breakdown of cash, accrual, and WIP accounting, and how each method affects the way you see your business. We’ll show how JobTread supports each approach so you can track job profitability accurately and make smarter financial decisions."
+  },
+  {
+   "id": "catalog-clarity",
+   "day": "2027-01-13",
+   "start": "15:00",
+   "end": "16:00",
+   "block": "Education Sessions",
+   "title": "Catalog Clarity: Structuring Your Way to Faster, More Accurate Estimates",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "estimating"
+   ],
+   "speakers": [
+    {
+     "name": "James Baron",
+     "role": "Owner / Founder, Honey Do Contractors Group / HD Signature Remodeling"
+    }
+   ],
+   "description": "Learn the system we use to structure cost items, cost groups, and budget templates so estimators can build complex estimates and budgets quickly and accurately. You'll see how that structure carries through to cleaner bid requests, purchase orders, and reliable job costing."
+  },
+  {
+   "id": "roundtable-3",
+   "day": "2027-01-13",
+   "start": "15:00",
+   "end": "16:00",
+   "block": "Education Sessions",
+   "title": "Curveballs: Price Swings, Delays, and Change Orders",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "roundtables"
+   ],
+   "speakers": [],
+   "description": ""
+  },
+  {
+   "id": "design-first",
+   "day": "2027-01-13",
+   "start": "15:00",
+   "end": "16:00",
+   "block": "Education Sessions",
+   "title": "Design First: Better Projects, Fewer Change Orders",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "project-management"
+   ],
+   "speakers": [
+    {
+     "name": "Adam Jackson",
+     "role": "President, Agile Cabinetry"
+    },
+    {
+     "name": "Paige Foster",
+     "role": "Chief Sales Officer, HomeCraft Cabinet Company"
+    }
+   ],
+   "description": "Most expensive change orders don't begin on the jobsite - they begin during planning, when appliances, vanities, and finishes get decided without the vendors and specialists who actually know what conflicts they'll create. This session shows how bringing design professionals and vendor partners in early, paired with JobTread's Plans and Selections, catches problems while they're still lines on a blueprint - leaving you with practical strategies to reduce change orders, strengthen vendor relationships, and elevate the client experience from day one."
+  },
+  {
+   "id": "from-owner-to-orchestrator",
+   "day": "2027-01-13",
+   "start": "15:00",
+   "end": "16:00",
+   "block": "Education Sessions",
+   "title": "From Owner to Orchestrator: Building an AI Operating Layer on Top of JobTread",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "implementation",
+    "ai"
+   ],
+   "speakers": [
+    {
+     "name": "Nicholas Svaikauskas",
+     "role": "President, Calgary Custom Concepts"
+    }
+   ],
+   "description": "AI is supposed to make business easier, so why are you working more\nhours than ever?\nSee how Calgary Custom Concepts increased throughput, revenue, and\nprofit without adding administrative or management headcount. You’ll\nget a live walkthrough of the AI agent that helps run the company\nacross JobTread, estimating, sales, accounting, customer\ncommunication, team resources, and daily operations. Leave with\ncreative, actionable ideas for building your own agent, choosing\nhigh-value work to delegate, improving execution, and training your\nteam to use AI without creating chaos."
+  },
+  {
+   "id": "simple-selections-from-options-to-allowances",
+   "day": "2027-01-13",
+   "start": "15:00",
+   "end": "16:00",
+   "block": "Education Sessions",
+   "title": "Simple Selections: From Options to Allowances",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "estimating",
+    "training"
+   ],
+   "speakers": [
+    {
+     "name": "Casey Taylor",
+     "role": "Customer Training Specialist, JobTread"
+    }
+   ],
+   "description": "Learn the basics of setting up selections in JobTread, including how to use allowances to keep clients on budget. You’ll see how to give clients clear, simple choices while protecting your margins and keeping every decision organized in one place."
+  },
+  {
+   "id": "stop-treating-every-lead-the-same",
+   "day": "2027-01-13",
+   "start": "15:00",
+   "end": "16:00",
+   "block": "Education Sessions",
+   "title": "Stop Treating Every Lead the Same",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "sales"
+   ],
+   "speakers": [
+    {
+     "name": "Blair Roedel",
+     "role": "Owner, BEC Innovations, LLC"
+    }
+   ],
+   "description": "Most remodelers and contractors treat every lead the same - the same follow-up, the same sales process, the same attention, whether the prospect is ready to sign or just window shopping. This session shows how to stop wasting effort where it doesn't pay off and build a lead qualification system that focuses your team's time on the prospects most likely to become clients."
+  },
+  {
+   "id": "networking-happy-hour",
+   "day": "2027-01-13",
+   "start": "16:00",
+   "end": "17:30",
+   "block": "General",
+   "title": "Networking Happy Hour",
+   "location": "Expo Hall",
+   "mapUrl": "https://www.jobtread.com/images/connect/2027/maps/expo-hall.webp",
+   "tracks": [],
+   "speakers": [],
+   "description": "Wind down the day with drinks, appetizers, and casual networking in the Expo Hall. Meet JobTread partners and make valuable connections with peers and industry leaders."
+  },
+  {
+   "id": "build-your-ai-agent-live",
+   "day": "2027-01-13",
+   "start": "16:15",
+   "end": "16:45",
+   "block": "Sponsor Sessions",
+   "title": "Build Your AI Agent Live: Walk In With a Problem, Walk Out With an Agent",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "integration",
+    "ai",
+    "beginner"
+   ],
+   "speakers": [
+    {
+     "name": "Elliott Wittstruck",
+     "role": "Head of Product, DATAx"
+    }
+   ],
+   "description": "This is a hands-on workshop, not a lecture. Bring your laptop and one back-office task you are tired of doing, like chasing invoices, reviewing daily logs, or drafting estimates. Together we'll build an AI agent specific to your business and your JobTread data, test it, and get it live in your DATAx account, ready for you to start using."
+  },
+  {
+   "id": "rinse-repeat-run-your-jobtread",
+   "day": "2027-01-13",
+   "start": "16:15",
+   "end": "16:45",
+   "block": "Sponsor Sessions",
+   "title": "Rinse & Repeat: Run Your JobTread Day With AI Skills",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "implementation",
+    "ai",
+    "intermediate"
+   ],
+   "speakers": [
+    {
+     "name": "Nick Peret",
+     "role": "Founder & CEO, Better Boss"
+    }
+   ],
+   "description": "You've got processes written down; your team runs them from memory; somewhere in between, the same mistakes keep happening. Nick Peret shows how contractors are turning their JobTread processes into AI skills — instructions Claude follows exactly, every time — and runs one live on a real org. Walk out with the exact steps to turn your own processes into AI skills, plus 70 copy-paste JobTread prompts you can run Monday morning."
+  },
+  {
+   "id": "wheres-the-cash-find-the-leaks",
+   "day": "2027-01-13",
+   "start": "16:15",
+   "end": "16:45",
+   "block": "Sponsor Sessions",
+   "title": "Where's the Cash? Find the Leaks Killing Your Margins",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "business",
+    "intermediate"
+   ],
+   "speakers": [
+    {
+     "name": "Randy Stanbury",
+     "role": "Founder, 4 Level Coach"
+    }
+   ],
+   "description": "Many builders are busier than ever but still face tight margins and inconsistent cash flow. The issue isn’t effort, it’s hidden breakdowns across estimating, sales, operations, and financial management that quietly drain profit. Learn how to uncover these hidden leaks, improve margins, and take back control so you can grow your business with more profit and less chaos."
+  },
+  {
+   "id": "who-not-how-building-the-team",
+   "day": "2027-01-13",
+   "start": "16:15",
+   "end": "16:45",
+   "block": "Sponsor Sessions",
+   "title": "Who Not How: Building the Team That Gives You Freedom",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "business",
+    "intermediate"
+   ],
+   "speakers": [
+    {
+     "name": "Cathy Raver",
+     "role": "Team Connector, Zephyr Connects"
+    }
+   ],
+   "description": "You've built a profitable company with solid processes, but if it still can't run without you, you don't own a business so much as a demanding job. This session shows you which seats to fill so you can step back, whether that means more freedom or a future sale, and how to fill those seats by defining clear outcomes and culture fit before you post the job. You'll learn how to spot the seat your company needs filled next and hand off responsibility without losing the culture you've built."
+  },
+  {
+   "id": "why-your-marketing-isnt-working",
+   "day": "2027-01-13",
+   "start": "16:15",
+   "end": "16:45",
+   "block": "Sponsor Sessions",
+   "title": "Why Your Marketing Isn’t Working (And How to Fix It)",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "marketing",
+    "beginner"
+   ],
+   "speakers": [
+    {
+     "name": "Spencer Powell",
+     "role": "CEO, Builder Funnel"
+    }
+   ],
+   "description": "Marketing problems rarely happen in just one place. A weak website, poor follow-up, inconsistent nurturing, or disconnected sales process can all create leaks in your growth engine. In this session, Spencer Powell introduces the Remodeler Growth Framework and shows how to identify the biggest gaps across the entire revenue funnel."
+  },
+  {
+   "id": "your-software-is-only-as-good",
+   "day": "2027-01-13",
+   "start": "16:15",
+   "end": "16:45",
+   "block": "Sponsor Sessions",
+   "title": "Your Software Is Only as Good as the Person Running It",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "intermediate",
+    "business"
+   ],
+   "speakers": [
+    {
+     "name": "James Russell",
+     "role": "Founder & CEO, BuildersVA"
+    }
+   ],
+   "description": "Plenty of builders pay for great tools and use a fraction of them because nobody has time to keep them current. James covers why your systems need an owner who isn't you, what that role looks like day to day, and how to tell if it's working."
+  },
+  {
+   "id": "beyond-ai-how-contractors-stand-out",
+   "day": "2027-01-13",
+   "start": "17:00",
+   "end": "17:30",
+   "block": "Sponsor Sessions",
+   "title": "Beyond AI: How Contractors Stand Out When Everyone Has the Same Tools",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "intermediate",
+    "business"
+   ],
+   "speakers": [
+    {
+     "name": "Tom Houghton",
+     "role": "Founder, Builders' Board"
+    }
+   ],
+   "description": "AI is making contractors faster, smarter, and more efficient, but when everyone has access to the same tools, technology alone is no longer the differentiator. This session will explore how contractors can stand out through customer experience, communication, judgment, brand, and the human elements AI cannot replicate. You’ll leave with a clearer framework for using AI as an advantage without letting your business start to look and sound like everyone else."
+  },
+  {
+   "id": "marketers-grade-their-own-homework",
+   "day": "2027-01-13",
+   "start": "17:00",
+   "end": "17:30",
+   "block": "Sponsor Sessions",
+   "title": "Marketers Grade Their Own Homework: The 4 Numbers That Tell You If Your Marketing Is Actually Working",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "beginner",
+    "marketing"
+   ],
+   "speakers": [
+    {
+     "name": "Adam McChesney",
+     "role": "Founder, Builders of Authority"
+    }
+   ],
+   "description": "Your marketing agency picks what success means, chooses the numbers that measure it, builds the report, and presents it. It's the only vendor in your business that grades its own work... and every one of them \"passes\". This session hands the scorecard back to you: four numbers from your own CRM, a ten-minute method for reading any report, and everything you need to know on how to be successful with marketing."
+  },
+  {
+   "id": "predictable-sales-the-lead-to-contract",
+   "day": "2027-01-13",
+   "start": "17:00",
+   "end": "17:30",
+   "block": "Sponsor Sessions",
+   "title": "Predictable Sales: The Lead-to-Contract Playbook for Design-Build Firms",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "intermediate",
+    "sales"
+   ],
+   "speakers": [
+    {
+     "name": "Mike Claudio",
+     "role": "CEO, WinRate Consulting"
+    }
+   ],
+   "description": "Stop guessing where your next project will come from. Learn how to build a repeatable sales and design process that moves qualified leads toward signed contracts, eliminates costly bottlenecks, and gives you greater confidence in your revenue pipeline. Walk away with practical strategies to improve conversions, strengthen your sales process, and create more predictable growth."
+  },
+  {
+   "id": "your-next-client-already-lives-within-a-mile-of-your-last",
+   "day": "2027-01-13",
+   "start": "17:00",
+   "end": "17:30",
+   "block": "Sponsor Sessions",
+   "title": "Your Next Client Already Lives Within a Mile of Your Last Job Site",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "intermediate",
+    "marketing"
+   ],
+   "speakers": [
+    {
+     "name": "Logan Shinholser",
+     "role": "Owner, Contractor Growth Network"
+    }
+   ],
+   "description": "Your best leads already come from the neighbors of your last project, but only when a happy client goes out of their way to show it off.\nThis session walks through the 5 stages of every job, from pre-construction to long after the final walkthrough, with simple things you can do at each one so the project you just finished keeps selling the next one on the same street. You'll leave with a pick-and-choose list for yard signs, door hangers, before and after photos, renderings and finished project pages that you can start using on your very next job."
+  },
+  {
+   "id": "your-software-isnt-the-problem",
+   "day": "2027-01-13",
+   "start": "17:00",
+   "end": "17:30",
+   "block": "Sponsor Sessions",
+   "title": "Your Software Isn’t the Problem: 5 Systems Every Contractor Needs to Scale",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "intermediate",
+    "implementation"
+   ],
+   "speakers": [
+    {
+     "name": "Kenneth Combs",
+     "role": "Founder & CEO, Builders Breakthrough Advisors"
+    }
+   ],
+   "description": "Most contractors don't need another app, more leads, or another employee. They need consistent systems that keep their businesses running smoothly. Software alone won't fix broken processes, but the right systems can turn JobTread into the operational foundation for a growing company. Discover five essential systems every contractor needs to improve consistency, accountability, and scalability."
+  },
+  {
+   "id": "shuttle-buses",
+   "day": "2027-01-13",
+   "start": "17:30",
+   "end": "22:00",
+   "block": "General",
+   "title": "Shuttle Buses",
+   "location": "Shuttle Bus Pick-Up",
+   "mapUrl": "https://www.jobtread.com/images/connect/2027/maps/shuttle-bus.webp",
+   "tracks": [],
+   "speakers": [],
+   "description": "Hop on one of our shuttle buses for a quick ride to the Welcome Party. Sit back, relax, and get ready for an evening of fun and networking!"
+  },
+  {
+   "id": "welcome-party-at-the-star-in-frisco",
+   "day": "2027-01-13",
+   "start": "18:00",
+   "end": "21:00",
+   "block": "General",
+   "title": "Welcome Party at The Star in Frisco",
+   "location": "Shuttle Bus Pick-Up",
+   "mapUrl": "https://www.jobtread.com/images/connect/2027/maps/shuttle-bus.webp",
+   "tracks": [],
+   "speakers": [],
+   "description": "Keep the energy going after day one of JobTread Connect! Join us Wednesday, January 13 from 6–9 PM at The Star in Frisco, home of the Dallas Cowboys, for food, drinks, entertainment, and a fun night with the JobTread community.\nSponsored by: DATAx, 4 Level Coach, QXO, and Builders’ Board"
+  },
+  {
+   "id": "breakfast-networking",
+   "day": "2027-01-14",
+   "start": "06:30",
+   "end": "08:00",
+   "block": "General",
+   "title": "Breakfast & Networking",
+   "location": "Breakfast & Lunch",
+   "mapUrl": "https://www.jobtread.com/images/connect/2027/maps/breakfast-lunch.webp",
+   "tracks": [],
+   "speakers": [],
+   "description": "Fuel up for the day with a delicious breakfast while continuing your conversations from day 1. It’s the perfect opportunity to connect and exchange ideas before diving into the day's sessions."
+  },
+  {
+   "id": "day-2-kickoff",
+   "day": "2027-01-14",
+   "start": "08:00",
+   "end": "09:00",
+   "block": "General",
+   "title": "Day 2 Kickoff",
+   "location": "Main Stage",
+   "mapUrl": "https://www.jobtread.com/images/connect/2027/maps/main-stage.webp",
+   "tracks": [],
+   "speakers": [
+    {
+     "name": "Anna Hunter",
+     "role": "Director of Learning & Development, JobTread"
+    }
+   ],
+   "description": "Join us for an energizing and informative session to kickstart your day! Recap yesterday's highlights and chart the course for an exciting day ahead."
+  },
+  {
+   "id": "ai-show-and-tell-estimating",
+   "day": "2027-01-14",
+   "start": "09:30",
+   "end": "10:30",
+   "block": "Education Sessions",
+   "title": "AI Show and Tell: Estimating",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "ai",
+    "estimating"
+   ],
+   "speakers": [],
+   "description": "See JobTread’s AI Budget Builder take a scope of work and a set of plans and turn them into a thorough, polished estimate in minutes. We’ll walk through it live so you can see how much time it saves and how easy it is to go from plans to a proposal you’re proud to send."
+  },
+  {
+   "id": "ancient-process-modern-system",
+   "day": "2027-01-14",
+   "start": "09:30",
+   "end": "10:30",
+   "block": "Education Sessions",
+   "title": "Ancient Process, Modern System: A JobTread Turnaround",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "implementation"
+   ],
+   "speakers": [
+    {
+     "name": "Jason Rall",
+     "role": "President, Williamson Boat Docks"
+    }
+   ],
+   "description": "After buying a 60-year-old marine construction business built on nothing but paper and guesswork, this session is a real-time case study in dragging a legacy operation into the modern world with JobTread. You'll see exactly how a company that had never used a real system got 20+ employees - from the office to the field - running on one, fast, without losing a step in execution."
+  },
+  {
+   "id": "fire-yourself",
+   "day": "2027-01-14",
+   "start": "09:30",
+   "end": "10:30",
+   "block": "Education Sessions",
+   "title": "Fire Yourself: How to Run 3 Divisions Without Running Every Job",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "business"
+   ],
+   "speakers": [
+    {
+     "name": "Brady Bankston",
+     "role": "Owner, Popularis Construction"
+    }
+   ],
+   "description": "You didn't start a business to run every job - but most contractors end up buried in every estimate, schedule, and fire because the operation only exists in their head. This session is about building SOPs that work for you: lean enough that people actually follow them and clear enough that a new hire can run the process without asking you, which is what makes space for one company to run three divisions - Commercial, Residential, and Small projects. Using a proven five-step method, we'll build one complete SOP live, showing you how to cut bloated processes down to what actually matters so your business can run without you in the room."
+  },
+  {
+   "id": "one-plan-two-languages",
+   "day": "2027-01-14",
+   "start": "09:30",
+   "end": "10:30",
+   "block": "Education Sessions",
+   "title": "One Plan, Two Languages: How Live Oak Studio Keeps Its Crew Aligned",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "communications"
+   ],
+   "speakers": [
+    {
+     "name": "Manuel De Lara",
+     "role": "Owner, Live Oak Studio LLC"
+    },
+    {
+     "name": "Hilario Garza",
+     "role": "Customer Success Manager, JobTread"
+    }
+   ],
+   "description": "Live Oak Studio designs and builds outdoor living spaces in Austin, Texas, with in-house crews who mainly speak Spanish and a small bilingual office. Owner Manny De Lara shows how JobTread keeps both sides working from one plan. He covers schedule templates tied to cost groups, automatic notifications, daily CompanyCam photos, to-dos, subcontractors in a shared portal, and a schedule-based bonus that got his foremen on board. You’ll leave with three things you can start doing Monday to overcome the language barrier with your own crews."
+  },
+  {
+   "id": "selections-without-the-chaos",
+   "day": "2027-01-14",
+   "start": "09:30",
+   "end": "10:30",
+   "block": "Education Sessions",
+   "title": "Selections Without the Chaos: How to Deliver Smoother, More Profitable Projects with JobTread",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "estimating"
+   ],
+   "speakers": [
+    {
+     "name": "Anna Hunter",
+     "role": "Director of Learning & Development, JobTread"
+    },
+    {
+     "name": "Todd Dawalt",
+     "role": "Founder & Host, Construction Leading Edge"
+    }
+   ],
+   "description": "Managing construction projects is getting more complex. Customers have more options, more selections to make, and higher expectations for clarity and communication. When selections, allowances, and decisions carry into construction, they can lead to cost surprises, delays, rework, and frustration."
+  },
+  {
+   "id": "souping-up-your-documents",
+   "day": "2027-01-14",
+   "start": "09:30",
+   "end": "10:30",
+   "block": "Education Sessions",
+   "title": "Souping Up Your Documents",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "project-management",
+    "training"
+   ],
+   "speakers": [
+    {
+     "name": "Marybeth Spinuzzi",
+     "role": "Customer Training Specialist, JobTread"
+    }
+   ],
+   "description": "Learn how to take your JobTread proposals from basic to standout using the design tools, layouts, and features already at your fingertips. You’ll leave with practical tips for creating polished, professional proposals that win more jobs and save you time on every estimate."
+  },
+  {
+   "id": "roundtable-4",
+   "day": "2027-01-14",
+   "start": "09:30",
+   "end": "10:30",
+   "block": "Education Sessions",
+   "title": "What's in Your Tech Stack?",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "roundtables"
+   ],
+   "speakers": [],
+   "description": ""
+  },
+  {
+   "id": "an-augmented-ai-approach-to-jobtread",
+   "day": "2027-01-14",
+   "start": "11:00",
+   "end": "12:00",
+   "block": "Education Sessions",
+   "title": "An Augmented-AI Approach To JobTread",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "implementation",
+    "ai"
+   ],
+   "speakers": [
+    {
+     "name": "Bradford Currin",
+     "role": "Owner, WNC Built"
+    },
+    {
+     "name": "Jared Lucas",
+     "role": "Owner, 828 Pros"
+    }
+   ],
+   "description": "AI is changing how contractors estimate, manage projects, and communicate - but it shouldn't replace the judgment that makes you good at your job. We'll show how an augmented approach keeps you at the center of the process, using AI to handle the heavy lifting while you stay in control of the decisions that matter."
+  },
+  {
+   "id": "blow-it-up",
+   "day": "2027-01-14",
+   "start": "11:00",
+   "end": "12:00",
+   "block": "Education Sessions",
+   "title": "Blow It Up: Rebuilding Your JobTread Catalog Without Losing Your Mind (or Your Data)",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "estimating"
+   ],
+   "speakers": [
+    {
+     "name": "Emma Locarnini",
+     "role": "Office Manager, Arizona Building Contractors"
+    }
+   ],
+   "description": "By attending, you will learn to recognize the warning signs of a catalog that has outgrown its structure - understanding why organic growth almost guarantees this by year two or three - and be able to decide whether your catalog needs a full rebuild or just a cleanup using clear gut-check criteria rather than guessing. You will understand how to rebuild on a real standard by applying naming conventions that make search, reporting, and onboarding actually work, while learning how to manage the transition seamlessly without losing historical data or disrupting active jobs. Finally, new and newer users will walk away with a clear blueprint to build their catalog right the first time and avoid the most common early mistakes."
+  },
+  {
+   "id": "roundtable-5",
+   "day": "2027-01-14",
+   "start": "11:00",
+   "end": "12:00",
+   "block": "Education Sessions",
+   "title": "Getting Your Team to Actually Use JobTread",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "roundtables"
+   ],
+   "speakers": [],
+   "description": ""
+  },
+  {
+   "id": "nothing-lost-nothing-missed",
+   "day": "2027-01-14",
+   "start": "11:00",
+   "end": "12:00",
+   "block": "Education Sessions",
+   "title": "Nothing Lost, Nothing Missed: Communication the JobTread Way",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "project-management"
+   ],
+   "speakers": [
+    {
+     "name": "Justin Merrick",
+     "role": "Owner/CEO, Merrick Construction & Design"
+    }
+   ],
+   "description": "Miscommunication is one of the fastest ways to lose time, money, and trust in construction — this session shows how one team transformed customer, subcontractor, and internal communication by centralizing everything in JobTread. You'll see practical, real-world examples of daily logs, proposals, bid requests, and to-do tracking that keep information from getting lost and give you proof that work is actually getting done."
+  },
+  {
+   "id": "three-roles-one-jobtread",
+   "day": "2027-01-14",
+   "start": "11:00",
+   "end": "12:00",
+   "block": "Education Sessions",
+   "title": "Three Roles, One JobTread: A Real Project, Start to Finish",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "project-management"
+   ],
+   "speakers": [
+    {
+     "name": "Kelley Turner",
+     "role": "Owner, Staycation Fiberglass Pools"
+    },
+    {
+     "name": "Jeffrey Turner",
+     "role": "Owner, Staycation Fiberglass Pools"
+    },
+    {
+     "name": "Adrian Marquis",
+     "role": "Sales Manager, Staycation Fiberglass Pools"
+    },
+    {
+     "name": "Michael Villarreal",
+     "role": "Customer Success Team Lead, JobTread"
+    }
+   ],
+   "description": "Follow one real customer project from the first lead to final warranty completion in this candid, interactive session told from three unique perspectives: the owner, operations director, and sales manager. Through a moderated Q&A format, you'll see how JobTread supports each of their roles differently across the entire customer journey."
+  },
+  {
+   "id": "using-onscreen-takeoff-for-estimating",
+   "day": "2027-01-14",
+   "start": "11:00",
+   "end": "12:00",
+   "block": "Education Sessions",
+   "title": "Using On-Screen Take Off For Estimating",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "training",
+    "estimating"
+   ],
+   "speakers": [
+    {
+     "name": "Rachel Booth",
+     "role": "Customer Training Specialist, JobTread"
+    }
+   ],
+   "description": "Learn how to use JobTread’s on-screen takeoff to pull accurate measurements straight from your plans and directly into your budget. You’ll see how to cut out manual math, reduce errors, and build estimates faster than ever."
+  },
+  {
+   "id": "accounting-bookkeepers-panel",
+   "day": "2027-01-14",
+   "start": "13:30",
+   "end": "14:30",
+   "block": "Industry Panel Sessions",
+   "title": "Accounting & Bookkeepers",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [],
+   "speakers": [],
+   "description": "Tune into the Accounting & Bookkeeping panel to hear from financial professionals specializing in the construction industry. Discover how to use JobTread for effective financial management, budgeting, and optimizing profitability in your projects."
+  },
+  {
+   "id": "commercial-contractors-panel",
+   "day": "2027-01-14",
+   "start": "13:30",
+   "end": "14:30",
+   "block": "Industry Panel Sessions",
+   "title": "Commercial Contractors",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [],
+   "speakers": [],
+   "description": "The Commercial Contractors panel will provide insights into leveraging JobTread for managing small to large-scale projects. Learn how to optimize processes, manage client expectations, and navigate complex regulations in commercial construction."
+  },
+  {
+   "id": "home-builder-panel",
+   "day": "2027-01-14",
+   "start": "13:30",
+   "end": "14:30",
+   "block": "Industry Panel Sessions",
+   "title": "Home Builders",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [],
+   "speakers": [],
+   "description": "Join our Home Building panel to hear from experienced contractors discussing how JobTread can streamline your workflows and enhance project management in residential construction. Learn best practices for optimizing processes from estimation to completion."
+  },
+  {
+   "id": "outdoor-living-contractors-panel",
+   "day": "2027-01-14",
+   "start": "13:30",
+   "end": "14:30",
+   "block": "Industry Panel Sessions",
+   "title": "Outdoor Living Contractors",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [],
+   "speakers": [],
+   "description": "Explore the Outdoor Living Contractors panel to discover how to enhance outdoor spaces, including deck building, through effective project management with JobTread. Panelists will share insights on landscaping and streamlining processes to boost efficiency and client satisfaction."
+  },
+  {
+   "id": "pool-builder-panel",
+   "day": "2027-01-14",
+   "start": "13:30",
+   "end": "14:30",
+   "block": "Industry Panel Sessions",
+   "title": "Pool Builders",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [],
+   "speakers": [],
+   "description": "Dive into the Pool Building panel, where industry experts will explore how to leverage JobTread for effective project tracking and client communication. Gain insights into innovative techniques and workflow optimization specific to pool construction."
+  },
+  {
+   "id": "remodelers-panel",
+   "day": "2027-01-14",
+   "start": "13:30",
+   "end": "14:30",
+   "block": "Industry Panel Sessions",
+   "title": "Remodelers",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [],
+   "speakers": [],
+   "description": "Join the Remodeling panel for a discussion on utilizing JobTread to enhance your renovation workflows. Panelists will share their expertise on managing client expectations and delivering exceptional results through efficient project management."
+  },
+  {
+   "id": "roofing-exteriors-panel",
+   "day": "2027-01-14",
+   "start": "13:30",
+   "end": "14:30",
+   "block": "Industry Panel Sessions",
+   "title": "Roofing & Exteriors",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [],
+   "speakers": [],
+   "description": "Join our Roofing & Exteriors panel to hear from contractors who have mastered project management for roofing, siding, and exterior renovations using JobTread. Learn how to streamline estimating, scheduling, and vendor coordination while improving accuracy, communication, and profit margins across every project."
+  },
+  {
+   "id": "specialty-contractors-panel",
+   "day": "2027-01-14",
+   "start": "13:30",
+   "end": "14:30",
+   "block": "Industry Panel Sessions",
+   "title": "Specialty Contractors",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [],
+   "speakers": [],
+   "description": "Engage with our Specialty Contractors panel as experts discuss how JobTread can help manage unique workflows within niche markets. Learn strategies for improving efficiency and communication, ensuring successful project execution."
+  },
+  {
+   "id": "enhancing-the-buyers-journey-with-efficiency-and-automation",
+   "day": "2027-01-14",
+   "start": "15:00",
+   "end": "16:00",
+   "block": "Education Sessions",
+   "title": "Enhancing the Buyer's Journey with Efficiency and Automation",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "project-management"
+   ],
+   "speakers": [
+    {
+     "name": "Mike McCormick",
+     "role": "Director of Employee Education and Resource Manager, River Pools Franchising, LLC"
+    }
+   ],
+   "description": "Documentation and communication are usually the first casualties of a busy contractor's workload - this session shows how a few manual actions can trigger a multitude of automated events for customers and team members alike, from a client's first portal login through proposals, permitting, and even final gift-giving. Useful for field and admin users alike, you'll leave with a practical framework for automating your customer pipeline so nothing falls through the cracks, no matter how busy the business gets."
+  },
+  {
+   "id": "from-followers-to-funded",
+   "day": "2027-01-14",
+   "start": "15:00",
+   "end": "16:00",
+   "block": "Education Sessions",
+   "title": "From Followers to Funded: How to Turn Social Media Into Real Revenue",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "marketing"
+   ],
+   "speakers": [
+    {
+     "name": "Felipe Freig",
+     "role": "CEO, Versa Homes"
+    }
+   ],
+   "description": "Most builders post a finished project, collect a few likes, and wonder why it never turns into real work — this session breaks down the exact system used to grow past 100,000 followers and turn that audience into booked projects and real revenue. You'll learn how to build a brand buyers trust before they call, create content that attracts your ideal client, and follow a simple, repeatable posting rhythm that moves followers from scrolling to signing a contract."
+  },
+  {
+   "id": "how-to-build-workflow-automations",
+   "day": "2027-01-14",
+   "start": "15:00",
+   "end": "16:00",
+   "block": "Education Sessions",
+   "title": "How to Build Workflow Automations",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "training",
+    "automation",
+    "workflows"
+   ],
+   "speakers": [
+    {
+     "name": "Casey Taylor",
+     "role": "Customer Training Specialist, JobTread"
+    }
+   ],
+   "description": "Learn how to build workflow automations in JobTread using triggers, actions, and filters to handle repetitive tasks for you. You’ll leave with practical automations you can set up right away to save time, reduce mistakes, and keep your business running smoothly."
+  },
+  {
+   "id": "no-surprises",
+   "day": "2027-01-14",
+   "start": "15:00",
+   "end": "16:00",
+   "block": "Education Sessions",
+   "title": "No Surprises: Tracking Allowances in JobTread So the Final Invoice Isn't a Fight",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "estimating"
+   ],
+   "speakers": [
+    {
+     "name": "Josh Farrand",
+     "role": "Owner, 8 Inch Nails Construction"
+    }
+   ],
+   "description": "Nothing kills client trust faster than a surprise on the final invoice, and allowances are usually where that surprise comes from. Built from the experience of running a one-man remodeling shop, this session shares a system that produces clarity without relying on memory to produce it. It walks through how to set up allowances in JobTread: flagging them so vendor cost shows on the proposal instead of hiding inside markup, reconciling receipts against them while the job runs, and surfacing an overage when the client makes the selection, not three months later. It also covers lessons learned along the way, including the time a transparency feature quietly hid a priced line from a client. Attendees will leave with a setup they can copy."
+  },
+  {
+   "id": "plans-in-proposal-out",
+   "day": "2027-01-14",
+   "start": "15:00",
+   "end": "16:00",
+   "block": "Education Sessions",
+   "title": "Plans In, Proposal Out: Templates + AI in JobTread",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "estimating",
+    "ai"
+   ],
+   "speakers": [
+    {
+     "name": "Ian Price",
+     "role": "President, Forest St. Builders"
+    }
+   ],
+   "description": "A complete plan set arrives. What if the bid requests, executive summary, and ballpark estimate were nearly done before you opened it?\nIan Price walks through the system Forest St. Builders built inside JobTread: trade-specific bid request and purchase order templates that get accurate, complete bids back the first time; a branded proposal header and footer that tells your company's story on every page; and two custom AI skills — one that reads a plan set and writes a client-ready executive summary, another that produces a ballpark estimate, header image, and draft client message inside your JobTread proposal template.\nYou'll leave with a framework for standardizing your own templates and a realistic picture of where AI actually saves hours in estimating."
+  },
+  {
+   "id": "sell-the-process-not-the-price",
+   "day": "2027-01-14",
+   "start": "15:00",
+   "end": "16:00",
+   "block": "Education Sessions",
+   "title": "Sell the Process, Not the Price",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "sales"
+   ],
+   "speakers": [
+    {
+     "name": "Bob Perez",
+     "role": "Owner, Stephen Thomas Construction"
+    }
+   ],
+   "description": "'How much will this cost?' is the question every contractor dreads because early on, you honestly don't know — this session shows how to turn that uncertainty into a selling point by teaching clients the process instead of chasing a number. You'll leave with a repeatable pre-con workflow in JobTread, using structured estimates, selections, and a client-facing portal to shift the conversation from 'what's it cost?' to 'how much do I want to spend?'"
+  },
+  {
+   "id": "roundtable-6",
+   "day": "2027-01-14",
+   "start": "15:00",
+   "end": "16:00",
+   "block": "Education Sessions",
+   "title": "Women in Construction",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "roundtables"
+   ],
+   "speakers": [],
+   "description": ""
+  },
+  {
+   "id": "build-a-pricing-calculator",
+   "day": "2027-01-14",
+   "start": "16:15",
+   "end": "16:45",
+   "block": "Sponsor Sessions",
+   "title": "Build a Pricing Calculator on Your Website That Generates Leads",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "intermediate",
+    "marketing"
+   ],
+   "speakers": [
+    {
+     "name": "Seth Van Daele",
+     "role": "Chief Marketing Officer, Home Builder Marketers"
+    }
+   ],
+   "description": "Breaking down, step by step, how to build a job cost estimator tool on your website that generates you leads, builds trust and turns shoppers into buyers."
+  },
+  {
+   "id": "finally-systemized",
+   "day": "2027-01-14",
+   "start": "16:15",
+   "end": "16:45",
+   "block": "Sponsor Sessions",
+   "title": "Finally Systemized: Stop Running Your Business From Your Head",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "intermediate",
+    "business"
+   ],
+   "speakers": [
+    {
+     "name": "Steve Rozenberg",
+     "role": "Founder, Black Box Business Solutions"
+    }
+   ],
+   "description": "Most contractors aren't short on work, they're short on headspace, because every answer, decision and open loop still lives in the owner's head. Steve Rozenberg and Casey Bernard break down the System Stack (System, Process, SOP, Checklist), and show how to find the one bottleneck worth fixing first, and how to use AI to turn what you already know into documented systems without writing them from scratch. Every attendee leaves with a free AI Prompt Book to start building their first system the same day."
+  },
+  {
+   "id": "the-money-side-of-the-job-site",
+   "day": "2027-01-14",
+   "start": "16:15",
+   "end": "16:45",
+   "block": "Sponsor Sessions",
+   "title": "The Money Side of the Job Site",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "beginner",
+    "financial"
+   ],
+   "speakers": [
+    {
+     "name": "Matthew Smith",
+     "role": "CEO and Co-Founder, Truss Payments"
+    }
+   ],
+   "description": "You’ve mastered the build. Matthew Smith, Founder and CEO of Truss, talks about the other half of the business: invoices, payments, cash flow, and everything that happens between the bid and the bank deposit. He’ll share what he’s seen from contractors who’ve figured it out, and what you can take back to your own operation."
+  },
+  {
+   "id": "vision-team-kp-is",
+   "day": "2027-01-14",
+   "start": "16:15",
+   "end": "16:45",
+   "block": "Sponsor Sessions",
+   "title": "Vision, Team, & KPIs: The Path to a Less Owner-Reliant Business",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "intermediate",
+    "business"
+   ],
+   "speakers": [
+    {
+     "name": "Kyle Hunt",
+     "role": "Owner, Remodelers On The Rise"
+    }
+   ],
+   "description": "You've got the foundational pieces in place. You know your numbers, you've started building a team, and you've delegated some things off your plate. In this session, Kyle Hunt walks through what comes next: casting a clear vision for where your business is going, aligning simple KPIs to that vision, and building the team you need to achieve it. You'll leave with a framework for scaling that doesn't depend on you being in every decision!"
+  },
+  {
+   "id": "who-owns-it",
+   "day": "2027-01-14",
+   "start": "16:15",
+   "end": "16:45",
+   "block": "Sponsor Sessions",
+   "title": "Who Owns It? The Missing Layer Between JobTread, AI, and a Business That Runs Without You",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "intermediate",
+    "implementation"
+   ],
+   "speakers": [
+    {
+     "name": "Zac Liquori",
+     "role": "Founder & CEO, ConstructAid"
+    }
+   ],
+   "description": "Most contractors don’t have a software problem, they have an ownership problem. Learn how Process, System, Owner, Cadence, and Accountability work together to keep work moving without everything landing back on the owner. Walk away with a simple framework to identify what should be fixed, automated, delegated, or eliminated."
+  },
+  {
+   "id": "from-new-lead-to-job-complete",
+   "day": "2027-01-14",
+   "start": "17:00",
+   "end": "17:30",
+   "block": "Sponsor Sessions",
+   "title": "From New Lead to Job Complete: Building a Sales & Communication System That Doesn’t Drop the Ball",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "intermediate",
+    "marketing"
+   ],
+   "speakers": [
+    {
+     "name": "Kyle Reed",
+     "role": "Founder, Stannect"
+    }
+   ],
+   "description": "In this session, we’ll break down what a well-designed sales and communication process should look like from the moment a new lead enters your business through the point that the project is completed.\nWe’ll cover how to structure your sales pipeline, when and how to follow up, what communication should be automated versus personal, and how your CRM and JobTread can work together so information moves seamlessly from marketing and sales into estimating, production, and project management.\nThe goal isn’t to add more software or more tasks. It’s to build a repeatable system that keeps leads from slipping through the cracks, gives your team clear next steps, and creates a consistent customer experience from first contact to finished project."
+  },
+  {
+   "id": "materials-are-only-half-the-job",
+   "day": "2027-01-14",
+   "start": "17:00",
+   "end": "17:30",
+   "block": "Sponsor Sessions",
+   "title": "Materials Are Only Half the Job: The QXO Advantage",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "beginner"
+   ],
+   "speakers": [
+    {
+     "name": "Joe Bagazinski",
+     "role": "Partnerships Manager, QXO"
+    }
+   ],
+   "description": "Many distributors can sell the same materials. The QXO advantage is how its people, locations, delivery capabilities and technology work together to keep projects moving. See how JobTread connects contractors directly to QXO products, pricing and ordering."
+  },
+  {
+   "id": "stop-getting-skipped",
+   "day": "2027-01-14",
+   "start": "17:00",
+   "end": "17:30",
+   "block": "Sponsor Sessions",
+   "title": "Stop Getting Skipped: How AI Search is Reshaping the Building Industry",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "advanced",
+    "marketing"
+   ],
+   "speakers": [
+    {
+     "name": "Rick Storlie",
+     "role": "Chief Lead Converter, Builder Lead Converter"
+    }
+   ],
+   "description": "When homeowners ask Google or ChatGPT to recommend a builder, is your company showing up? Discover how AI-powered search is changing the way customers find and evaluate contractors. Learn practical strategies to improve your online visibility, strengthen your digital presence, and position your business to earn more recommendations in an increasingly AI-driven search landscape."
+  },
+  {
+   "id": "successful-miserable-trapped",
+   "day": "2027-01-14",
+   "start": "17:00",
+   "end": "17:30",
+   "block": "Sponsor Sessions",
+   "title": "Successful. Miserable. Trapped. How to Build a Business Worth Having",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "intermediate",
+    "business"
+   ],
+   "speakers": [
+    {
+     "name": "Tom Reber",
+     "role": "Founder, The Contractor Fight"
+    }
+   ],
+   "description": "Most contractors who hit $500K, $1M, or more don't feel free. They feel trapped: the business looks successful from the outside, but every decision, problem, and sale still runs through them. Drawing from his new book, Successful. Miserable. Trapped., Tom Reber breaks down why growth alone doesn't fix that, and walks through the specific shifts owners make to take command of the business they built instead of being owned by it. You'll leave knowing where your business is weakest and what to fix first to build a business worth having."
+  },
+  {
+   "id": "technology-for-sustainable-growth",
+   "day": "2027-01-14",
+   "start": "17:00",
+   "end": "17:30",
+   "block": "Sponsor Sessions",
+   "title": "Technology for Sustainable Growth",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "intermediate",
+    "implementation"
+   ],
+   "speakers": [
+    {
+     "name": "Kim Chan",
+     "role": "CEO, Premier Consulting Group"
+    },
+    {
+     "name": "Philip Chung",
+     "role": "COO, Premier Consulting Group"
+    }
+   ],
+   "description": "Sustainable growth is more than technology. We focus on people, process, and technology to answer where Jobtread should fit in your technology landscape."
+  },
+  {
+   "id": "big-night-out-at-lucky-strike",
+   "day": "2027-01-14",
+   "start": "18:00",
+   "end": "21:00",
+   "block": "General",
+   "title": "Big Night Out at Lucky Strike",
+   "location": "Shuttle Bus Pick-Up",
+   "mapUrl": "https://www.jobtread.com/images/connect/2027/maps/shuttle-bus.webp",
+   "tracks": [],
+   "speakers": [],
+   "description": "Keep the fun going Thursday night at Lucky Strike! Join us for our Big Night Out with bowling, food, drinks, and plenty of time to hang out with fellow JobTread customers, partners, and the JobTread team.\nSponsored by: Better Boss"
+  },
+  {
+   "id": "tread-talks",
+   "day": "2027-01-15",
+   "start": "08:00",
+   "end": "09:00",
+   "block": "General",
+   "title": "Tread Talks",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [],
+   "speakers": [],
+   "description": "Modeled after the TED Talk style, Tread Talks are fast-paced, inspiring sessions where industry leaders, innovators, and partners share powerful insights in just 20 minutes each. With three talks happening back-to-back in every session, you’ll walk away with fresh ideas, practical strategies, and big-picture inspiration you can apply to your work and your life."
+  },
+  {
+   "id": "ai-show-and-tell-project-management",
+   "day": "2027-01-15",
+   "start": "09:30",
+   "end": "10:30",
+   "block": "Education Sessions",
+   "title": "AI Show and Tell: Project Management",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "ai",
+    "project-management"
+   ],
+   "speakers": [],
+   "description": "See how JobTread's AI project management tools help you stay on top of every job, from tracking progress to surfacing what needs your attention next. We'll show them in action live so you can see how they save time, reduce follow-ups, and keep projects moving forward."
+  },
+  {
+   "id": "advanced-scheduling",
+   "day": "2027-01-15",
+   "start": "09:30",
+   "end": "10:30",
+   "block": "Education Sessions",
+   "title": "Advanced Scheduling",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "training",
+    "project-management"
+   ],
+   "speakers": [
+    {
+     "name": "Brandon Richardson",
+     "role": "Customer Training Specialist, JobTread"
+    }
+   ],
+   "description": "Take your scheduling to the next level by exploring the advanced features in JobTread’s schedule tool. You’ll learn practical techniques to plan jobs more precisely, keep your team and trades on track, and adjust quickly when things change."
+  },
+  {
+   "id": "confidence-by-design",
+   "day": "2027-01-15",
+   "start": "09:30",
+   "end": "10:30",
+   "block": "Education Sessions",
+   "title": "Confidence by Design: Turning Uncertainty Into Your Competitive Edge",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "business"
+   ],
+   "speakers": [
+    {
+     "name": "Candice Rania",
+     "role": "President/Director of Pre-Construction, Homestead Builders Group"
+    },
+    {
+     "name": "Morgan Thomas",
+     "role": "VP/Director of Build, Homestead Builders Group"
+    }
+   ],
+   "description": "Homeowners aren't just buying craftsmanship, they're buying confidence. Inconsistent communication and reactive management often undermine it before the first nail goes in. This session shows how HBG built an operating system around a single promise, Deliver Certainty, sharing the real tools, templates, dashboards, and JobTread workflows that turn complex projects into a predictable, trust-building client experience."
+  },
+  {
+   "id": "lead-to-warranty",
+   "day": "2027-01-15",
+   "start": "09:30",
+   "end": "10:30",
+   "block": "Education Sessions",
+   "title": "Lead to Warranty: Map Your Company in JobTread",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "workflows"
+   ],
+   "speakers": [
+    {
+     "name": "Megan Peyton",
+     "role": "Founder & Principal Consultant, LuxeCraft Consulting"
+    }
+   ],
+   "description": "Map your entire operation from lead intake through warranty, name who owns every handoff, and match each phase to the JobTread feature that should carry it, including where workflows can lend a hand. You’ll leave with a first-draft map of your own company, so you know exactly what to build, in what order, and who’s responsible for it."
+  },
+  {
+   "id": "measure-once-price-instantly",
+   "day": "2027-01-15",
+   "start": "09:30",
+   "end": "10:30",
+   "block": "Education Sessions",
+   "title": "Measure Once, Price Instantly: Formula-Driven Roofing Estimates in JobTread",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "estimating"
+   ],
+   "speakers": [
+    {
+     "name": "Brandon Byrd",
+     "role": "Commercial VP, Quality Exteriors"
+    }
+   ],
+   "description": "Most roofing estimates get measured one way on Monday and a different way on Thursday - and the pricing behind them is a guess at how old it is. This session builds the fix in JobTread: standardized measurement templates for steep-slope shingle and low-slope commercial alike, so every takeoff captures the same fields every time, and a cost catalog organized by material type and coverage rate so material and labor calculate themselves straight from the takeoff quantities using JobTread's formula engine. You'll leave with a repeatable takeoff-to-cost workflow, a catalog structure that stays easy to update as prices move, and the specific traps to avoid - double-counted cost groups and stale pricing that quietly eat margin. New to JobTread or already estimating in it, you'll have concrete steps to cut hours off every estimate."
+  },
+  {
+   "id": "post-this-job-win-that-job",
+   "day": "2027-01-15",
+   "start": "09:30",
+   "end": "10:30",
+   "block": "Education Sessions",
+   "title": "Post This Job, Win That Job",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "marketing"
+   ],
+   "speakers": [
+    {
+     "name": "Mike Coffey",
+     "role": "Owner, Coffey Custom Builds, Inc."
+    }
+   ],
+   "description": "If you think social media is for influencers, not contractors, this session is built to change your mind - we'll break down how filming everyday jobs on your phone, between tasks, can build a real pipeline of signed work. You'll leave with a simple capture-and-post system, the metrics that actually predict jobs (hint: not likes), and exactly what to film tomorrow to start turning content into contracts."
+  },
+  {
+   "id": "roundtable-7",
+   "day": "2027-01-15",
+   "start": "09:30",
+   "end": "10:30",
+   "block": "Education Sessions",
+   "title": "The Client I Should Have Walked Away From",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "roundtables"
+   ],
+   "speakers": [],
+   "description": ""
+  },
+  {
+   "id": "networking",
+   "day": "2027-01-15",
+   "start": "10:30",
+   "end": "12:00",
+   "block": "General",
+   "title": "Networking",
+   "location": "Expo Hall",
+   "mapUrl": "https://www.jobtread.com/images/connect/2027/maps/expo-hall.webp",
+   "tracks": [],
+   "speakers": [],
+   "description": "Networking in the Expo Hall to meet JobTread partners and make valuable connections with peers and industry leaders."
+  },
+  {
+   "id": "designing-your-internal-team",
+   "day": "2027-01-15",
+   "start": "10:45",
+   "end": "11:15",
+   "block": "Sponsor Sessions",
+   "title": "Designing your Internal Team and Work Delegation",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "leadership",
+    "project-management"
+   ],
+   "speakers": [
+    {
+     "name": "Lariena Armstrong",
+     "role": "Client Relations, Virtual Construction Controllers"
+    }
+   ],
+   "description": "Are you wearing too many hats trying to cover all the internal jobs functions yourself? Learn how others create their teams and set themselves up for success in delegating their work. Get real examples of organizational team charts, team positions and job descriptions to help create stability for your operations and back office. Envision and create your internal organizational team and the minimum position required to effectively delegate your work."
+  },
+  {
+   "id": "grasp-success-in-2027",
+   "day": "2027-01-15",
+   "start": "10:45",
+   "end": "11:15",
+   "block": "Sponsor Sessions",
+   "title": "GRASP Success in 2027!",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "intermediate",
+    "business"
+   ],
+   "speakers": [
+    {
+     "name": "Doug Howard",
+     "role": "President, Growth Team Strategies"
+    }
+   ],
+   "description": "Experience this fun, informative, energetic and actionable presentation about how to use the GRASP (growth readiness and strategic planning) model, best practices and tools to make sure your business has a clear 5-year plan and success in 2027. Building on the 10 strategies from the JobTread Business Playbook, Doug Howard will show how the GRASP model, related tools and JobTread can work together to make sure business owners know their number, leverage their competitive advantage, engage their team all in the interest of creating a growing, more profitable and more valuable company."
+  },
+  {
+   "id": "modern-team-building",
+   "day": "2027-01-15",
+   "start": "10:45",
+   "end": "11:15",
+   "block": "Sponsor Sessions",
+   "title": "Modern Team Building: The New Way to Build a Winning Team",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "leadership",
+    "project-management"
+   ],
+   "speakers": [
+    {
+     "name": "Paul Sanneman",
+     "role": "Founder & CEO, Contractor Staffing Source"
+    }
+   ],
+   "description": "Hiring has changed, and contractors need a modern approach to finding the right people. In this session, we’ll explore how technology and AI are reshaping recruiting and walk through a proven 10-step system for attracting, evaluating, hiring, and onboarding great employees. You’ll learn practical ways to build stronger teams while avoiding the costly mistakes that can come from relying on résumés and gut instinct alone."
+  },
+  {
+   "id": "the-builders-ai-agent-org-chart",
+   "day": "2027-01-15",
+   "start": "10:45",
+   "end": "11:15",
+   "block": "Sponsor Sessions",
+   "title": "The Builders' AI Agent Org Chart: How to Design, Deploy, and Improve Your Digital Workforce",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "intermediate",
+    "business"
+   ],
+   "speakers": [
+    {
+     "name": "Russ Stephens",
+     "role": "Co-Founder, Association of Professional Builders (APB)"
+    }
+   ],
+   "description": "- Why adding AI tools one at a time rarely adds up to a better business, and what to do instead\n- Which seats in your business should be filled by people and which by AI agents, and how to map that on your own org chart\n- The three kinds of agents every setup needs: the ones that do the work, the ones that check it, and the ones that fix what the checks find\n- How to set up a simple daily feedback loop, so your agents get better each day without you having to test them yourself\n- Where to start: choosing the first role in your business to hand over"
+  },
+  {
+   "id": "would-you-quote-this",
+   "day": "2027-01-15",
+   "start": "10:45",
+   "end": "11:15",
+   "block": "Sponsor Sessions",
+   "title": "Would You Quote This? Three Design Decisions That Change Your AI Estimate",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "ai",
+    "estimating"
+   ],
+   "speakers": [
+    {
+     "name": "Will Pritikin",
+     "role": "Founder, Aforma Design Studio"
+    }
+   ],
+   "description": "One ADU, two JobTread AI budget drafts: would you quote A, B, or neither? We’ll compare drafts built from a typical scope and a detailed design handoff against the builder’s signed estimate, then reveal how site scope, window-and-door choices, and unresolved selections affect the numbers. Leave with a one-page checklist to send your designer and a practical way to distinguish confirmed scope, allowances, and assumptions before quoting."
+  },
+  {
+   "id": "your-sub-said-what",
+   "day": "2027-01-15",
+   "start": "10:45",
+   "end": "11:15",
+   "block": "Sponsor Sessions",
+   "title": "Your Sub Said WHAT?! Why Every Contractor Needs a Written Subcontract",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "intermediate",
+    "business"
+   ],
+   "speakers": [
+    {
+     "name": "Karalynn Cromeens",
+     "role": "Owner, The Cromeens Law Firm"
+    }
+   ],
+   "description": "Great subcontractor relationships are important, but trust alone won’t protect your business when a project goes sideways. In this session, Karalynn Cromeens breaks down why written subcontracts are essential, what every agreement should include, and how the right contract can help you avoid costly misunderstandings, protect your profits, and keep your projects moving."
+  },
+  {
+   "id": "from-profit-to-wealth",
+   "day": "2027-01-15",
+   "start": "11:30",
+   "end": "12:00",
+   "block": "Sponsor Sessions",
+   "title": "From Profit to Wealth: How Builders Unlock Their Business Potential",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "intermediate",
+    "business"
+   ],
+   "speakers": [
+    {
+     "name": "Paul Atherton",
+     "role": "Co-Founder & CEO, Highspire"
+    }
+   ],
+   "description": "You’ve built a profitable company, but profit alone isn’t wealth, and most builders never make the leap from one to the other. Builders are uniquely positioned to create generational wealth, because the skills and assets they already have give them an edge most investors don’t have.\nIn this session, you’ll learn the five levels every builder moves through on the way to building a self-managed company, and how to identify where your business sits today.\nThen we’ll answer the question few builders ask: what comes after a self-managed company?\nYou’ll see why builders are uniquely positioned to create generational wealth, and how the skills you already use to build for clients can build lasting value for generations to come.\nYou’ll leave knowing your current level, your next move, and the path from profit to wealth."
+  },
+  {
+   "id": "stop-posting-start-recruiting",
+   "day": "2027-01-15",
+   "start": "11:30",
+   "end": "12:00",
+   "block": "Sponsor Sessions",
+   "title": "Stop Posting. Start Recruiting: The 5 Pillars for Building a Construction Hiring Machine",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [],
+   "speakers": [
+    {
+     "name": "Justin Landry",
+     "role": "Founder, JL Talent Soutions"
+    }
+   ],
+   "description": "“Stop Posting. Start Recruiting” is a practical 30-minute session built around the five pillars of modern construction hiring: Position, Attract, Funnel, Assess, and Close. It shows contractors how to move beyond job boards and build a repeatable recruiting system that creates better candidates and better hiring decisions. Attendees will learn how to diagnose weak points in their hiring funnel, assess both skill and fit, and improve their chances of landing top talent."
+  },
+  {
+   "id": "why-ai-isnt-working-for-you",
+   "day": "2027-01-15",
+   "start": "11:30",
+   "end": "12:00",
+   "block": "Sponsor Sessions",
+   "title": "Why AI isn't working for you",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [],
+   "speakers": [
+    {
+     "name": "Skye Scofield",
+     "role": "CEO, Overtime"
+    }
+   ],
+   "description": "AI was supposed to give you time back, yet you’re still chasing leads, updating your website, and catching up on admin after hours. In 30 minutes, we’ll break down what it takes for AI to handle useful work: the right tasks, the right business context, and a clear way to check the results. See how Overtime brings those pieces together to help you get work off your plate."
+  },
+  {
+   "id": "your-first-va",
+   "day": "2027-01-15",
+   "start": "11:30",
+   "end": "12:00",
+   "block": "Sponsor Sessions",
+   "title": "Your First VA: What to Hand Off, How to Train Them, and How to Stop Doing It All Yourself",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [],
+   "speakers": [
+    {
+     "name": "Philip Sessions",
+     "role": "Founder, Refined VA"
+    }
+   ],
+   "description": "Most contractors wait too long to get help, and then hand a VA a login with no plan. That is why it doesn't stick.\nIn this session, Philip walks beginners through the tasks a virtual assistant can own first, how to set them up inside JobTread so the work stays consistent, and the common mistakes that cause contractors to take everything back.\nEvery attendee will walk away with a 30-day VA onboarding template to make their first handoff simple."
+  },
+  {
+   "id": "building-forms-in-jobtread",
+   "day": "2027-01-15",
+   "start": "13:00",
+   "end": "14:00",
+   "block": "Education Sessions",
+   "title": "Building Forms in JobTread",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "project-management"
+   ],
+   "speakers": [
+    {
+     "name": "Marybeth Spinuzzi",
+     "role": "Customer Training Specialist, JobTread"
+    }
+   ],
+   "description": "Learn how to use JobTread’s form builder, including the AI Form Builder, to create forms that collect exactly what you need from customers, vendors, and your own team. You’ll leave ready to replace scattered emails and paperwork with simple, organized forms that save time and keep every detail in one place."
+  },
+  {
+   "id": "built-to-sell-not-just-to-run",
+   "day": "2027-01-15",
+   "start": "13:00",
+   "end": "14:00",
+   "block": "Education Sessions",
+   "title": "Built to Sell, Not Just to Run",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "business"
+   ],
+   "speakers": [
+    {
+     "name": "Jamie Landreman",
+     "role": "Owner, Build With You Pools"
+    }
+   ],
+   "description": "Many contractors build a job, not a company - and when it’s time to exit, buyers won’t pay for a business that only exists in the owner’s head. This session shows how to use JobTread as your system of record, turning job costing, documentation, and day-to-day operations into the clean, audit-ready, transferable asset buyers actually scrutinize and pay for."
+  },
+  {
+   "id": "roundtable-8",
+   "day": "2027-01-15",
+   "start": "13:00",
+   "end": "14:00",
+   "block": "Education Sessions",
+   "title": "From Notes to Action: Your 90-Day Plan",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "roundtables"
+   ],
+   "speakers": [],
+   "description": ""
+  },
+  {
+   "id": "how-far-can-jobtread-go",
+   "day": "2027-01-15",
+   "start": "13:00",
+   "end": "14:00",
+   "block": "Education Sessions",
+   "title": "How Far Can JobTread Go? Building AI That Gets Smarter With Every Bid",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "estimating",
+    "ai"
+   ],
+   "speakers": [
+    {
+     "name": "Andy Holtz",
+     "role": "Director of Operations, Hundred Mile House"
+    }
+   ],
+   "description": "Learn how to turn one of JobTread's most powerful features, budget parameters, into the engine of an AI-powered system - one that structures your cost codes, drives budget strategy, and turns every vendor bid into data that sharpens the next number, all without plugins or external software. This session breaks down the architecture, the phased estimating model, and the feedback loop that makes it possible, giving you a real blueprint for how far AI can take JobTread."
+  },
+  {
+   "id": "the-creek-will-kill-you",
+   "day": "2027-01-15",
+   "start": "13:00",
+   "end": "14:00",
+   "block": "Education Sessions",
+   "title": "The Creek Will Kill You: Seeing the Hidden Risks in Your Business",
+   "location": null,
+   "mapUrl": null,
+   "tracks": [
+    "leadership"
+   ],
+   "speakers": [
+    {
+     "name": "Sean Sandona",
+     "role": "Vice President, Jackson Carter Design Build"
+    }
+   ],
+   "description": "Learn to spot the hidden risks and warning signs threatening your business before they become expensive mistakes. Through six hard-earned lessons from 30 years in construction and entrepreneurship - including bankruptcy, rapid growth, litigation, and rebuilding - this interactive session challenges attendees to examine their businesses while exploring how JobTread’s visibility, systems, and community can expose problems earlier and support better decisions. Leave seeing your business differently - and knowing what needs your attention next."
+  },
+  {
+   "id": "awards-ceremony",
+   "day": "2027-01-15",
+   "start": "14:30",
+   "end": "15:00",
+   "block": "General",
+   "title": "Awards Ceremony",
+   "location": "Main Stage",
+   "mapUrl": "https://www.jobtread.com/images/connect/2027/maps/main-stage.webp",
+   "tracks": [],
+   "speakers": [],
+   "description": "Join us as we give a shoutout to our amazing JobTread Pros who have rocked the construction world and give them the recognition they truly deserve! We can't wait to celebrate the remarkable achievements of our dedicated JobTread software users."
+  },
+  {
+   "id": "what-s-coming-next-for-jobtread",
+   "day": "2027-01-15",
+   "start": "15:00",
+   "end": "16:00",
+   "block": "Keynote",
+   "title": "What's Coming Next for JobTread",
+   "location": "Main Stage",
+   "mapUrl": "https://www.jobtread.com/images/connect/2027/maps/main-stage.webp",
+   "tracks": [],
+   "speakers": [],
+   "description": "Where have we been? Where are we now? What's next? Join us in our excitement as we announce product developments and our future product roadmap!"
+  }
+ ]
+}
